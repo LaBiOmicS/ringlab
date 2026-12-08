@@ -70,7 +70,7 @@ const en: Dict = {
   'how2.title': 'Pair your ring',
   'how2.text': 'Turn off Bluetooth on the phone that uses QRing, then pick your ring in the browser’s Bluetooth window.',
   'how3.title': 'Explore and export',
-  'how3.text': 'Watch live vitals, run a raw-signal test and download CSV or JSON for your own analysis.',
+  'how3.text': 'Watch live vitals, record a research session and export CSV, EDF or WFDB for your own analysis. No ring yet? Try the built-in simulator.',
 
   'science.eyebrow': 'For biomedical engineering',
   'science.title': 'A low-cost bench for real biosignal work',
@@ -83,13 +83,13 @@ const en: Dict = {
   's3.title': 'Motion artifacts',
   's3.text': 'Simultaneous PPG and accelerometer for artifact-removal and signal-quality research.',
   's4.title': 'Open data formats',
-  's4.text': 'CSV and JSON today; WFDB and EDF (PhysioNet) next, with guided protocols and pseudonymized sessions.',
+  's4.text': 'CSV and JSON, plus EDF and WFDB (PhysioNet) per ring, with guided protocols, event markers and pseudonymized sessions.',
   'science.available': 'Available',
   'science.soon': 'Roadmap',
   'science.disclaimer':
     'RingLab is a research and education tool, not a medical device. Do not use it for diagnosis or treatment.',
 
-  'ai.eyebrow': 'Coming next',
+  'ai.eyebrow': 'Experimental',
   'ai.title': 'On-device AI that never phones home',
   'ai.text':
     'Ask questions about your own sleep, heart rate and sessions with Gemini Nano, the AI model built into desktop Chrome. The numbers are computed in code; the model only explains them, and nothing leaves your computer.',
@@ -116,6 +116,7 @@ const en: Dict = {
   'status.done': 'Done',
   'status.next': 'Next',
   'status.planned': 'Planned',
+  'status.beta': 'Beta',
   'r1': 'Static web app on GitHub Pages',
   'r2': 'Connection, model detection and auto-reconnect',
   'r3': 'Raw-signal feasibility test across models',
@@ -125,6 +126,7 @@ const en: Dict = {
   'r7': 'Research mode: sessions, event markers, several rings at once',
   'r8': 'Biosignal bench: raw PPG analysis and PhysioNet formats',
   'r9': 'On-device AI with Gemini Nano',
+  'r10': 'Validation on real rings, model by model (R02–R12, Ring 2 Pro)',
 
   'privacy.title': 'Your body, your data',
   'privacy.text':
@@ -154,6 +156,7 @@ const en: Dict = {
   'cta.title': 'Put a lab on your finger.',
   'cta.text': 'Open the app, pair your ring and see your own raw signals in under a minute.',
   'cta.btn': 'Launch RingLab',
+  'cta.ext': 'Or install it as a Chrome extension (.zip, load unpacked)',
 
   'footer.tagline': 'Open biosignal lab for low-cost smart rings.',
   'footer.credits': 'Built on the open work of',
@@ -222,7 +225,7 @@ const es: Dict = {
   'how2.title': 'Empareja tu anillo',
   'how2.text': 'Apaga el Bluetooth del teléfono que usa QRing y elige tu anillo en la ventana Bluetooth del navegador.',
   'how3.title': 'Explora y exporta',
-  'how3.text': 'Mira tus signos vitales en vivo, ejecuta una prueba de señales crudas y descarga CSV o JSON para tu propio análisis.',
+  'how3.text': 'Mira los signos vitales en vivo, graba una sesión de investigación y exporta CSV, EDF o WFDB para tu propio análisis. ¿Aún sin anillo? Prueba el simulador incluido.',
 
   'science.eyebrow': 'Para ingeniería biomédica',
   'science.title': 'Un banco de pruebas económico para trabajar con bioseñales reales',
@@ -235,13 +238,13 @@ const es: Dict = {
   's3.title': 'Artefactos de movimiento',
   's3.text': 'PPG y acelerómetro simultáneos para investigar la eliminación de artefactos y la calidad de la señal.',
   's4.title': 'Formatos de datos abiertos',
-  's4.text': 'CSV y JSON hoy; WFDB y EDF (PhysioNet) a continuación, con protocolos guiados y sesiones seudonimizadas.',
+  's4.text': 'CSV y JSON, además de EDF y WFDB (PhysioNet) por anillo, con protocolos guiados, marcadores de eventos y sesiones seudonimizadas.',
   'science.available': 'Disponible',
   'science.soon': 'En la hoja de ruta',
   'science.disclaimer':
     'RingLab es una herramienta de investigación y educación, no un dispositivo médico. No lo uses para diagnóstico ni tratamiento.',
 
-  'ai.eyebrow': 'Próximamente',
+  'ai.eyebrow': 'Experimental',
   'ai.title': 'IA en el dispositivo, sin enviar nada a la nube',
   'ai.text':
     'Haz preguntas sobre tu sueño, tu frecuencia cardíaca y tus sesiones con Gemini Nano, el modelo de IA integrado en Chrome de escritorio. Los números se calculan en código; el modelo solo los explica, y nada sale de tu computadora.',
@@ -268,6 +271,7 @@ const es: Dict = {
   'status.done': 'Hecho',
   'status.next': 'Siguiente',
   'status.planned': 'Planeado',
+  'status.beta': 'Beta',
   'r1': 'Aplicación web estática en GitHub Pages',
   'r2': 'Conexión, detección de modelo y reconexión automática',
   'r3': 'Prueba de viabilidad de señales crudas para todos los modelos',
@@ -277,6 +281,7 @@ const es: Dict = {
   'r7': 'Modo investigación: sesiones, marcadores de eventos, varios anillos a la vez',
   'r8': 'Banco de bioseñales: análisis del PPG crudo y formatos PhysioNet',
   'r9': 'IA en el dispositivo con Gemini Nano',
+  'r10': 'Validación en anillos reales, modelo por modelo (R02–R12, Ring 2 Pro)',
 
   'privacy.title': 'Tu cuerpo, tus datos',
   'privacy.text':
@@ -306,6 +311,7 @@ const es: Dict = {
   'cta.title': 'Lleva un laboratorio en el dedo.',
   'cta.text': 'Abre la app, empareja tu anillo y mira tus propias señales crudas en menos de un minuto.',
   'cta.btn': 'Abrir RingLab',
+  'cta.ext': 'O instálalo como extensión de Chrome (.zip, cargar descomprimida)',
 
   'footer.tagline': 'Laboratorio abierto de bioseñales para anillos inteligentes económicos.',
   'footer.credits': 'Construido sobre el trabajo abierto de',
@@ -374,7 +380,7 @@ const pt: Dict = {
   'how2.title': 'Pareie seu anel',
   'how2.text': 'Desligue o Bluetooth do celular que usa o QRing e escolha seu anel na janela de Bluetooth do navegador.',
   'how3.title': 'Explore e exporte',
-  'how3.text': 'Acompanhe os sinais vitais ao vivo, rode um teste de sinais brutos e baixe CSV ou JSON para a sua própria análise.',
+  'how3.text': 'Veja os sinais vitais ao vivo, grave uma sessão de pesquisa e exporte CSV, EDF ou WFDB para a sua própria análise. Ainda sem anel? Experimente o simulador embutido.',
 
   'science.eyebrow': 'Para engenharia biomédica',
   'science.title': 'Uma bancada de baixo custo para trabalho real com biossinais',
@@ -387,13 +393,13 @@ const pt: Dict = {
   's3.title': 'Artefatos de movimento',
   's3.text': 'PPG e acelerômetro simultâneos para pesquisa em remoção de artefatos e qualidade de sinal.',
   's4.title': 'Formatos de dados abertos',
-  's4.text': 'CSV e JSON hoje; WFDB e EDF (PhysioNet) em seguida, com protocolos guiados e sessões pseudonimizadas.',
+  's4.text': 'CSV e JSON, além de EDF e WFDB (PhysioNet) por anel, com protocolos guiados, marcadores de evento e sessões pseudonimizadas.',
   'science.available': 'Disponível',
   'science.soon': 'No roadmap',
   'science.disclaimer':
     'O RingLab é uma ferramenta de pesquisa e ensino, não um dispositivo médico. Não o use para diagnóstico ou tratamento.',
 
-  'ai.eyebrow': 'Em breve',
+  'ai.eyebrow': 'Experimental',
   'ai.title': 'IA no próprio aparelho, sem mandar nada para a nuvem',
   'ai.text':
     'Faça perguntas sobre seu sono, sua frequência cardíaca e suas sessões com o Gemini Nano, o modelo de IA embutido no Chrome para computador. Os números são calculados em código; o modelo só os explica, e nada sai do seu computador.',
@@ -420,6 +426,7 @@ const pt: Dict = {
   'status.done': 'Feito',
   'status.next': 'Próximo',
   'status.planned': 'Planejado',
+  'status.beta': 'Beta',
   'r1': 'App web estático no GitHub Pages',
   'r2': 'Conexão, detecção de modelo e reconexão automática',
   'r3': 'Teste de viabilidade de sinais brutos para todos os modelos',
@@ -429,6 +436,7 @@ const pt: Dict = {
   'r7': 'Modo pesquisa: sessões, marcadores de evento, vários anéis ao mesmo tempo',
   'r8': 'Bancada de biossinais: análise do PPG bruto e formatos PhysioNet',
   'r9': 'IA no aparelho com Gemini Nano',
+  'r10': 'Validação em anéis reais, modelo a modelo (R02–R12, Ring 2 Pro)',
 
   'privacy.title': 'Seu corpo, seus dados',
   'privacy.text':
@@ -458,6 +466,7 @@ const pt: Dict = {
   'cta.title': 'Um laboratório no seu dedo.',
   'cta.text': 'Abra o app, pareie seu anel e veja seus próprios sinais brutos em menos de um minuto.',
   'cta.btn': 'Abrir o RingLab',
+  'cta.ext': 'Ou instale como extensão do Chrome (.zip, carregar sem compactação)',
 
   'footer.tagline': 'Laboratório aberto de biossinais para anéis inteligentes de baixo custo.',
   'footer.credits': 'Construído sobre o trabalho aberto de',

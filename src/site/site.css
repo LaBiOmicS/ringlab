@@ -266,3 +266,7 @@ details p { padding: 0 1.3rem 1.1rem; margin: 0; color: var(--muted); }
   .hero { padding-top: 3.5rem; }
   .nav-actions .btn { display: none; }
 }
+
+.cta-ext { margin-top: 14px; font-size: 14px; }
+.cta-ext a { color: var(--muted, #9aa4b8); text-decoration: underline; text-underline-offset: 3px; }
+.cta-ext a:hover { color: inherit; }

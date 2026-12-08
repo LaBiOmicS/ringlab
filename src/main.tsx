@@ -3,24 +3,16 @@ import ReactDOM from 'react-dom/client';
 import '@fontsource-variable/geist';
 import '@fontsource-variable/geist-mono';
 import './index.css';
-import App from './App';
-import { ThemeProvider } from './lib/design-system/ThemeProvider';
-import { ToastProvider } from './components/glass/ToastContainer';
-import { ErrorBoundary } from './components/glass/ErrorBoundary';
+import { App } from './app/App';
+import { I18nProvider } from './app/i18n';
+import { registerServiceWorker } from './app/pwa';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <ThemeProvider>
-      <ToastProvider>
-        <ErrorBoundary>
-          <a href="#main-content" className="skip-link">
-            Pular para o conteúdo
-          </a>
-          <div id="main-content">
-            <App />
-          </div>
-        </ErrorBoundary>
-      </ToastProvider>
-    </ThemeProvider>
+    <I18nProvider>
+      <App />
+    </I18nProvider>
   </React.StrictMode>,
 );
+
+registerServiceWorker();
