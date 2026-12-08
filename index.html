@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.title"></title>
+    <meta name="description" data-i18n-attr="content:meta.description" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RingLab" />
+    <meta property="og:description" data-i18n-attr="content:meta.description" />
+    <link rel="icon" href="./ringlab.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="https://labiomics.github.io/ringlab/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://labiomics.github.io/ringlab/?lang=es" />
+    <link rel="alternate" hreflang="pt-BR" href="https://labiomics.github.io/ringlab/?lang=pt-BR" />
+    <script type="module" src="./src/site/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="top">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="RingLab">
+          <img src="./ringlab.svg" alt="" width="28" height="28" />
+          <span>RingLab</span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#features" data-i18n="nav.features"></a>
+          <a href="#how" data-i18n="nav.how"></a>
+          <a href="#science" data-i18n="nav.science"></a>
+          <a href="#rings" data-i18n="nav.rings"></a>
+          <a href="#roadmap" data-i18n="nav.roadmap"></a>
+          <a href="#faq" data-i18n="nav.faq"></a>
+        </nav>
+        <div class="nav-actions">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en">EN</button>
+            <button type="button" data-lang="es">ES</button>
+            <button type="button" data-lang="pt-BR">PT</button>
+          </div>
+          <a class="btn btn-small btn-primary" href="./app/" data-i18n="nav.cta"></a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="glow glow-a" aria-hidden="true"></div>
+        <div class="glow glow-b" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="badge" data-i18n="hero.badge"></span>
+            <h1 data-i18n="hero.title"></h1>
+            <p class="lead" data-i18n="hero.subtitle"></p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="./app/">
+                <span data-i18n="hero.cta1"></span>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/LaBiOmicS/ringlab" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span data-i18n="hero.cta2"></span>
+              </a>
+            </div>
+            <p class="hero-note" data-i18n="hero.note"></p>
+          </div>
+
+          <figure class="mock" aria-label="RingLab app illustration">
+            <div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>ringlab · app</span></div>
+              <div class="mock-body">
+                <div class="mock-device">
+                  <div class="ring-icon" aria-hidden="true"></div>
+                  <div>
+                    <strong>Colmi R10</strong>
+                    <span class="dot-live" data-i18n="hero.mock.status"></span>
+                  </div>
+                </div>
+                <div class="mock-stats">
+                  <div class="mock-stat">
+                    <span data-i18n="hero.mock.hr"></span>
+                    <b>68 <small>bpm</small></b>
+                  </div>
+                  <div class="mock-stat">
+                    <span data-i18n="hero.mock.spo2"></span>
+                    <b>98 <small>%</small></b>
+                  </div>
+                </div>
+                <div class="mock-wave">
+                  <span data-i18n="hero.mock.ppg"></span>
+                  <svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="wg" x1="0" x2="1">
+                        <stop offset="0" stop-color="#22d3ee" stop-opacity="0.1" />
+                        <stop offset="0.5" stop-color="#22d3ee" />
+                        <stop offset="1" stop-color="#a78bfa" />
+                      </linearGradient>
+                    </defs>
+                    <path class="ppg" d="M0 80 C20 80 30 78 40 72 S55 20 70 22 S85 60 95 62 S110 55 120 60 S140 80 160 80 C180 80 190 78 200 72 S215 20 230 22 S245 60 255 62 S270 55 280 60 S300 80 320 80 C340 80 350 78 360 72 S375 20 390 22 S405 60 415 62 S430 55 440 60 S460 80 480 80 C500 80 510 78 520 72 S535 20 550 22 S565 60 575 62 S590 55 600 60" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <figcaption data-i18n="hero.mock.caption"></figcaption>
+          </figure>
+        </div>
+
+        <div class="container stats">
+          <div><b>US$ 20</b><span data-i18n="stats.cost"></span></div>
+          <div><b>0</b><span data-i18n="stats.servers"></span></div>
+          <div><b>10</b><span data-i18n="stats.models"></span></div>
+          <div><b>3</b><span data-i18n="stats.langs"></span></div>
+        </div>
+      </section>
+
+      <!-- PROBLEMA / SOLUÇÃO -->
+      <section class="section">
+        <div class="container split">
+          <div class="card card-muted">
+            <span class="eyebrow" data-i18n="problem.eyebrow"></span>
+            <h2 data-i18n="problem.title"></h2>
+            <p data-i18n="problem.text"></p>
+          </div>
+          <div class="card card-accent">
+            <span class="eyebrow" data-i18n="solution.eyebrow"></span>
+            <h2 data-i18n="solution.title"></h2>
+            <p data-i18n="solution.text"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECURSOS -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="features.title"></h2>
+            <p data-i18n="features.subtitle"></p>
+          </div>
+          <div class="grid-3">
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><h3 data-i18n="f1.title"></h3><p data-i18n="f1.text"></p></article>
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3 data-i18n="f2.title"></h3><p data-i18n="f2.text"></p></article>
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h3 data-i18n="f3.title"></h3><p data-i18n="f3.text"></p></article>
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3 data-i18n="f4.title"></h3><p data-i18n="f4.text"></p></article>
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><h3 data-i18n="f5.title"></h3><p data-i18n="f5.text"></p></article>
+            <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><h3 data-i18n="f6.title"></h3><p data-i18n="f6.text"></p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMO FUNCIONA -->
+      <section class="section section-alt" id="how">
+        <div class="container">
+          <div class="section-head"><h2 data-i18n="how.title"></h2></div>
+          <ol class="steps">
+            <li><span class="step-n">1</span><h3 data-i18n="how1.title"></h3><p data-i18n="how1.text"></p></li>
+            <li><span class="step-n">2</span><h3 data-i18n="how2.title"></h3><p data-i18n="how2.text"></p></li>
+            <li><span class="step-n">3</span><h3 data-i18n="how3.title"></h3><p data-i18n="how3.text"></p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- CIÊNCIA -->
+      <section class="section" id="science">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="science.eyebrow"></span>
+            <h2 data-i18n="science.title"></h2>
+            <p data-i18n="science.text"></p>
+          </div>
+          <div class="grid-4">
+            <article class="feature"><span class="pill pill-done" data-i18n="science.available"></span><h3 data-i18n="s1.title"></h3><p data-i18n="s1.text"></p></article>
+            <article class="feature"><span class="pill" data-i18n="science.soon"></span><h3 data-i18n="s2.title"></h3><p data-i18n="s2.text"></p></article>
+            <article class="feature"><span class="pill" data-i18n="science.soon"></span><h3 data-i18n="s3.title"></h3><p data-i18n="s3.text"></p></article>
+            <article class="feature"><span class="pill pill-done" data-i18n="science.available"></span><h3 data-i18n="s4.title"></h3><p data-i18n="s4.text"></p></article>
+          </div>
+          <p class="disclaimer" data-i18n="science.disclaimer"></p>
+        </div>
+      </section>
+
+      <!-- IA -->
+      <section class="section">
+        <div class="container">
+          <div class="ai card">
+            <div>
+              <span class="eyebrow" data-i18n="ai.eyebrow"></span>
+              <h2 data-i18n="ai.title"></h2>
+              <p data-i18n="ai.text"></p>
+            </div>
+            <ul class="chat" aria-hidden="true">
+              <li data-i18n="ai.q1"></li>
+              <li data-i18n="ai.q2"></li>
+              <li data-i18n="ai.q3"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANÉIS -->
+      <section class="section section-alt" id="rings">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="rings.title"></h2>
+            <p data-i18n="rings.subtitle"></p>
+          </div>
+          <div class="table-wrap">
+            <table class="rings">
+              <thead>
+                <tr>
+                  <th data-i18n="rings.model"></th>
+                  <th data-i18n="rings.temp"></th>
+                  <th data-i18n="rings.accel"></th>
+                  <th data-i18n="rings.status"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>R02 · R03</td><td data-i18n="rings.no"></td><td>~1 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R06</td><td data-i18n="rings.no"></td><td>~1 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R07</td><td data-i18n="rings.unknown"></td><td>—</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R08</td><td data-i18n="rings.yes"></td><td>~25 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R09</td><td data-i18n="rings.yes"></td><td>~25 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R10</td><td data-i18n="rings.unknown"></td><td>~25 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R11 (QRing)</td><td data-i18n="rings.unknown"></td><td>—</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>R12</td><td data-i18n="rings.unknown"></td><td>~25 Hz</td><td data-i18n="rings.pending"></td></tr>
+                <tr><td>Ring 2 Pro</td><td data-i18n="rings.yes"></td><td>—</td><td data-i18n="rings.pending"></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note" data-i18n="rings.note"></p>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="roadmap.title"></h2>
+            <p data-i18n="roadmap.subtitle"></p>
+          </div>
+          <ol class="timeline">
+            <li class="done"><span class="pill pill-done" data-i18n="status.done"></span><p data-i18n="r1"></p></li>
+            <li class="done"><span class="pill pill-done" data-i18n="status.done"></span><p data-i18n="r2"></p></li>
+            <li class="done"><span class="pill pill-done" data-i18n="status.done"></span><p data-i18n="r3"></p></li>
+            <li class="next"><span class="pill pill-next" data-i18n="status.next"></span><p data-i18n="r4"></p></li>
+            <li class="next"><span class="pill pill-next" data-i18n="status.next"></span><p data-i18n="r5"></p></li>
+            <li><span class="pill" data-i18n="status.planned"></span><p data-i18n="r6"></p></li>
+            <li><span class="pill" data-i18n="status.planned"></span><p data-i18n="r7"></p></li>
+            <li><span class="pill" data-i18n="status.planned"></span><p data-i18n="r8"></p></li>
+            <li><span class="pill" data-i18n="status.planned"></span><p data-i18n="r9"></p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PRIVACIDADE -->
+      <section class="section section-alt">
+        <div class="container privacy">
+          <div>
+            <h2 data-i18n="privacy.title"></h2>
+            <p data-i18n="privacy.text"></p>
+          </div>
+          <ul class="checks">
+            <li data-i18n="privacy.p1"></li>
+            <li data-i18n="privacy.p2"></li>
+            <li data-i18n="privacy.p3"></li>
+            <li data-i18n="privacy.p4"></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container narrow">
+          <div class="section-head"><h2 data-i18n="faq.title"></h2></div>
+          <details><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+          <details><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+          <details><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+          <details><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+          <details><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
+          <details><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section">
+        <div class="container">
+          <div class="cta">
+            <h2 data-i18n="cta.title"></h2>
+            <p data-i18n="cta.text"></p>
+            <a class="btn btn-primary btn-large" href="./app/" data-i18n="cta.btn"></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#top"><img src="./ringlab.svg" alt="" width="24" height="24" /><span>RingLab</span></a>
+          <p data-i18n="footer.tagline"></p>
+          <p class="muted" data-i18n="footer.disclaimer"></p>
+        </div>
+        <div>
+          <p class="muted" data-i18n="footer.credits"></p>
+          <ul class="credits">
+            <li><a href="https://github.com/KpG782/colmi-ring-webapp" rel="noopener">colmi-ring-webapp</a></li>
+            <li><a href="https://github.com/tahnok/colmi_r02_client" rel="noopener">colmi_r02_client</a></li>
+            <li><a href="https://github.com/DavidWAbrahams/ha-colmi-ble" rel="noopener">ha-colmi-ble</a></li>
+            <li><a href="https://github.com/saksham2001/PulseLoopiOS" rel="noopener">PulseLoop</a></li>
+            <li><a href="https://github.com/robinojw/openring" rel="noopener">openring</a></li>
+            <li><a href="https://github.com/edgeimpulse/example-data-collection-colmi-r02" rel="noopener">Edge Impulse example</a></li>
+          </ul>
+        </div>
+        <div>
+          <a href="https://github.com/LaBiOmicS/ringlab" rel="noopener">GitHub</a>
+          <p class="muted"><a href="https://github.com/LaBiOmicS/ringlab/blob/main/LICENSE" rel="noopener" data-i18n="footer.license"></a> · © 2026 LaBiOmicS</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

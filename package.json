@@ -1,0 +1,43 @@
+{
+  "name": "ringlab",
+  "version": "2.0.0-alpha.1",
+  "description": "RingLab: open biosignal lab for Colmi smart rings, in the browser (Web Bluetooth)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc -b --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.0",
+    "@fontsource-variable/geist-mono": "^5.2.0",
+    "lucide-react": "^0.561.0",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "recharts": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/web-bluetooth": "^0.0.21",
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite": "^7",
+    "vitest": "^3.2.7"
+  },
+  "homepage": "https://labiomics.github.io/ringlab/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LaBiOmicS/ringlab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LaBiOmicS/ringlab/issues"
+  }
+}
